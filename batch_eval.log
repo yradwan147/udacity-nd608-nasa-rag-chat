@@ -1,0 +1,51 @@
+
+=== [overview] Give a concise overview of the Apollo 11 mission objectives and primary milestones.
+
+=== [emergency] What was the critical emergency that occurred during Apollo 13, and how did the crew and Mission Control respond?
+
+=== [disaster_analysis] Analyze what caused the Challenger (STS-51-L) disaster and which decisions contributed to it.
+
+=== [crew] Who were the crew members of Apollo 11 and what were their individual roles during the mission?
+
+=== [technical] What technical systems on the Apollo 13 Lunar Module were used to keep the crew alive after the oxygen tank failure?
+
+=== [timeline] Build a step-by-step timeline of key events during Apollo 11 from launch through lunar landing.
+
+=== [communication] What communication procedures did Mission Control use with the spacecraft during these Apollo and Shuttle missions?
+
+=== [lessons_learned] What major lessons did NASA take away from the Challenger investigation that affected future shuttle operations?
+
+Done. Wrote eval_results.json in 246.7s
+Aggregate:
+{
+  "response_relevancy": {
+    "mean": 0.6337554135112753,
+    "min": 0.0,
+    "max": 0.9380904472272921,
+    "n": 8
+  },
+  "faithfulness": {
+    "mean": 0.7476190476190476,
+    "min": 0.5833333333333334,
+    "max": 1.0,
+    "n": 8
+  },
+  "bleu_score": {
+    "mean": 0.24327387768155317,
+    "min": 1.423255597518914e-09,
+    "max": 0.678674146218212,
+    "n": 8
+  },
+  "rouge_score": {
+    "mean": 0.14282772416294454,
+    "min": 0.05665722379603399,
+    "max": 0.2406576980568012,
+    "n": 8
+  },
+  "context_precision": {
+    "mean": 0.999999999975,
+    "min": 0.999999999975,
+    "max": 0.999999999975,
+    "n": 8
+  }
+}

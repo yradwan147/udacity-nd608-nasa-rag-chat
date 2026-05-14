@@ -1,0 +1,293 @@
+{
+  "config": {
+    "chroma_dir": "./chroma_db_openai",
+    "collection_name": "nasa_space_missions_text",
+    "n_results": 4,
+    "model": "gpt-3.5-turbo",
+    "eval_file": "evaluation_dataset.txt",
+    "openai_base_url": "https://openai.vocareum.com/v1"
+  },
+  "results": [
+    {
+      "category": "overview",
+      "mission_filter": "apollo_11",
+      "question": "Give a concise overview of the Apollo 11 mission objectives and primary milestones.",
+      "context_chunks": [
+        {
+          "source": "NASA_NTRS_Archive_19710015566_textract_full_text",
+          "mission": "apollo_11"
+        },
+        {
+          "source": "NASA_NTRS_Archive_19710015566_textract_full_text",
+          "mission": "apollo_11"
+        },
+        {
+          "source": "19900066485_textract_full_text",
+          "mission": "apollo_11"
+        },
+        {
+          "source": "NASA_NTRS_Archive_19710015566_textract_full_text",
+          "mission": "apollo_11"
+        }
+      ],
+      "answer": "**Mission Objectives:**\n- Primary Objective: Perform a manned lunar landing and return safely to Earth.\n- Secondary Objectives: Included 11 objectives from various categories.\n\n**Primary Milestones:**\n1. Launch: July 16, 1969, from Kennedy Space Center, Florida.\n2. Lunar Landing: July 20, 1969, with crew members Neil Armstrong, Michael Collins, and Edwin Aldrin.\n3. Return: Command module landed in the Pacific Ocean at 195-1/4 hours g.e.t.\n4. Recovery: Crew donned biological isolation garments, retrieved by helicopter, and taken to U.S.S. Hornet.\n5. Quarantine: Crew and lunar material samples transported to Lunar Receiving Laboratory in Houston, Texas.",
+      "ragas_scores": {
+        "response_relevancy": 0.6415915289222107,
+        "faithfulness": 0.75,
+        "bleu_score": 0.20561290593817605,
+        "rouge_score": 0.1444043321299639,
+        "context_precision": 0.999999999975
+      }
+    },
+    {
+      "category": "emergency",
+      "mission_filter": "apollo_13",
+      "question": "What was the critical emergency that occurred during Apollo 13, and how did the crew and Mission Control respond?",
+      "context_chunks": [
+        {
+          "source": "AS13_PAO_textract_full_text",
+          "mission": "apollo_13"
+        },
+        {
+          "source": "AS13_PAO_textract_full_text",
+          "mission": "apollo_13"
+        },
+        {
+          "source": "AS13_PAO_textract_full_text",
+          "mission": "apollo_13"
+        },
+        {
+          "source": "AS13_PAO_textract_full_text",
+          "mission": "apollo_13"
+        }
+      ],
+      "answer": "**Critical Emergency:**\n\n- **Leak in Cryogenic Oxygen:** There was a serious problem with a leak in the cryogenic oxygen in the Service Module, affecting the electrical power system and breathing oxygen for the crew (Apollo 13 PAO transcript).\n\n**Response:**\n\n- **Crew Actions:**\n  - **Moved to Lunar Module (LM):** Two of the Apollo 13 crew members moved into the Lunar Module (LM) (Apollo 13 PAO transcript).\n  - **System Adjustments:** In response to Mission Control instructions, the crew closed the SUIT fan circuit breaker, turned off the GLYCOL pump, verified fuel cell pumps were off, turned off O2 fans in tank 2, and made adjustments to the fuel cell pumps (Apollo 13 PAO transcript).\n\n- **Mission Control Actions:**\n  - **Instructions to Crew:** Mission Control provided specific instructions to the crew regarding system adjustments and actions to take in response to the emergency (Apollo 13 PAO transcript).\n  - **Monitoring and Support:** Mission Control closely monitored the situation, provided guidance to the crew, and worked on solutions to address the emergency (Apollo 13 PAO transcript).\n\n**Note:** For further details on the ongoing response and resolution of the emergency, additional transcripts or documents may provide more information.",
+      "ragas_scores": {
+        "response_relevancy": 0.5222578647478711,
+        "faithfulness": 0.75,
+        "bleu_score": 0.15158544571254237,
+        "rouge_score": 0.12098009188361411,
+        "context_precision": 0.999999999975
+      }
+    },
+    {
+      "category": "disaster_analysis",
+      "mission_filter": "challenger",
+      "question": "Analyze what caused the Challenger (STS-51-L) disaster and which decisions contributed to it.",
+      "context_chunks": [
+        {
+          "source": "108-AAG_STS-51L_Mission_Audio_transcript",
+          "mission": "challenger"
+        },
+        {
+          "source": "109-AAG_STS-51L_Mission_Audio_transcript",
+          "mission": "challenger"
+        },
+        {
+          "source": "109-AAG_STS-51L_Mission_Audio_transcript",
+          "mission": "challenger"
+        },
+        {
+          "source": "109-AAG_STS-51L_Mission_Audio_transcript",
+          "mission": "challenger"
+        }
+      ],
+      "answer": "**Challenger Disaster Analysis:**\n\n**Cause of Disaster:**\n- The Challenger disaster occurred approximately 1 minute and a half after launch from the Kennedy Space Center.\n- The explosion of the Space Shuttle Challenger led to a national tragedy.\n- Preliminary searches of the ocean where Challenger impacted did not reveal any evidence that the crew survived ([1] Challenger | Source: 108-AAG_STS-51L_Mission_Audio_transcript).\n\n**Contributing Decisions:**\n- The decision to launch Challenger was made based on the belief that the shuttle was quite ready to go, and there was no pressure to launch despite previous delays ([3] Challenger | Source: 109-AAG_STS-51L_Mission_Audio_transcript).\n- Flight safety was stated as the number one priority in the space shuttle program, and a detailed assessment of the circumstances leading to the disaster was planned to understand what occurred ([2] Challenger | Source: 109-AAG_STS-51L_Mission_Audio_transcript).\n\n**Additional Information Needed:**\n- The specific technical reasons for the explosion and any engineering or mechanical failures that contributed to the disaster are not provided in the available transcripts.\n- Further investigation reports or technical analyses would be required to provide a more detailed understanding of the causes and contributing factors to the Challenger disaster.",
+      "ragas_scores": {
+        "response_relevancy": 0.0,
+        "faithfulness": 0.7142857142857143,
+        "bleu_score": 0.229205584159491,
+        "rouge_score": 0.13418530351437702,
+        "context_precision": 0.999999999975
+      }
+    },
+    {
+      "category": "crew",
+      "mission_filter": "apollo_11",
+      "question": "Who were the crew members of Apollo 11 and what were their individual roles during the mission?",
+      "context_chunks": [
+        {
+          "source": "NASA_NTRS_Archive_19710015566_textract_full_text",
+          "mission": "apollo_11"
+        },
+        {
+          "source": "19900066485_textract_full_text",
+          "mission": "apollo_11"
+        },
+        {
+          "source": "NASA_NTRS_Archive_19710015566_textract_full_text",
+          "mission": "apollo_11"
+        },
+        {
+          "source": "a11transscript_cm_textract_full_text",
+          "mission": "apollo_11"
+        }
+      ],
+      "answer": "**Crew Members and Roles in Apollo 11:**\n\n1. **Neil A. Armstrong (Commander):**\n   - Role: Commander of the mission.\n\n2. **Michael Collins (Command Module Pilot):**\n   - Role: Command Module Pilot.\n\n3. **Edwin E. Aldrin, Jr. (Lunar Module Pilot):**\n   - Role: Lunar Module Pilot.\n\n(Source: Apollo 11 NASA_NTRS_Archive_19710015566_textract_full_text)",
+      "ragas_scores": {
+        "response_relevancy": 0.9380904472272921,
+        "faithfulness": 1.0,
+        "bleu_score": 0.08130850857597448,
+        "rouge_score": 0.05665722379603399,
+        "context_precision": 0.999999999975
+      }
+    },
+    {
+      "category": "technical",
+      "mission_filter": "apollo_13",
+      "question": "What technical systems on the Apollo 13 Lunar Module were used to keep the crew alive after the oxygen tank failure?",
+      "context_chunks": [
+        {
+          "source": "AS13_PAO_textract_full_text",
+          "mission": "apollo_13"
+        },
+        {
+          "source": "AS13_PAO_textract_full_text",
+          "mission": "apollo_13"
+        },
+        {
+          "source": "AS13_PAO_textract_full_text",
+          "mission": "apollo_13"
+        },
+        {
+          "source": "AS13_PAO_textract_full_text",
+          "mission": "apollo_13"
+        }
+      ],
+      "answer": "**Life Support Systems on Apollo 13 Lunar Module:**\n\n- **Batteries:** The crew was instructed to get the batteries in high taps (Activation 12, Step 3 - AS13_PAO_textract_full_text).\n  \n- **Consumables:** The Lunar Module served as a lifeboat with consumables like oxygen and electrical power to bring the crew back to Earth (AS13_PAO_textract_full_text).\n  \n- **Descent Propulsion System:** The Lunar Module's descent propulsion system was used to propel the entire spacecraft stack to higher velocity for the return to Earth (AS13_PAO_textract_full_text).\n\nThese systems were crucial in sustaining the crew's life after the oxygen tank failure on Apollo 13.",
+      "ragas_scores": {
+        "response_relevancy": 0.8653736031080349,
+        "faithfulness": 0.75,
+        "bleu_score": 0.18625671324303977,
+        "rouge_score": 0.09563066776586976,
+        "context_precision": 0.999999999975
+      }
+    },
+    {
+      "category": "timeline",
+      "mission_filter": "apollo_11",
+      "question": "Build a step-by-step timeline of key events during Apollo 11 from launch through lunar landing.",
+      "context_chunks": [
+        {
+          "source": "NASA_NTRS_Archive_19710015566_textract_full_text",
+          "mission": "apollo_11"
+        },
+        {
+          "source": "19900066485_textract_full_text",
+          "mission": "apollo_11"
+        },
+        {
+          "source": "NASA_NTRS_Archive_19710015566_textract_full_text",
+          "mission": "apollo_11"
+        },
+        {
+          "source": "NASA_NTRS_Archive_19710015566_textract_full_text",
+          "mission": "apollo_11"
+        }
+      ],
+      "answer": "**Launch and Earth Orbit:**\n- The Apollo 11 space vehicle was launched on July 16, 1969, at 8:32 a.m. e.s.t. from Kennedy Space Center, Florida (Source: NASA_NTRS_Archive_19710015566_textract_full_text).\n- The spacecraft and the S-IVB were inserted into a 100.7- by 99.2-mile earth parking orbit (Source: NASA_NTRS_Archive_19710015566_textract_full_text).\n- After a 2-1/2-hour checkout period, the spacecraft/S-IVB combination was injected into the translunar phase of the mission (Source: NASA_NTRS_Archive_19710015566_textract_full_text).\n\n**Translunar Phase:**\n- Activities during earth orbit checkout, Translunar Injection (TLI), transposition and docking, spacecraft ejection, and translunar coast were similar to those of Apollo 10 (Source: NASA_NTRS_Archive_19900066485_textract_full_text).\n- Only one midcourse correction was performed during this phase (Source: NASA_NTRS_Archive_19900066485_textract_full_text).\n\n**Lunar Landing:**\n- The lunar module landed on the Moon on July 20, 1969 (Source: NASA_NTRS_Archive_19710015566_textract_full_text).\n- Neil Armstrong and Edwin Aldrin became the first humans to walk on the Moon (Source: NASA_NTRS_Archive_19710015566_textract_full_text).\n- Lunar material samples were collected, and surface photographs were taken (Source: NASA_NTRS_Archive_19710015566_textract_full_text).\n\n**Return to Earth:**\n- The lunar module lifted off from the Moon on July 21, 1969 (Source: NASA_NTRS_Archive_19710015566_textract_full_text).\n- The command module landed in the Pacific Ocean at 195-1/4 hours g.e.t. (Source: NASA_NTRS_Archive_19710015566_textract_full_text).\n- The crew donned biological isolation garments and were retrieved by helicopter to the primary recovery ship, U.S.S. Hornet (Source: NASA_NTRS_Archive_19710015566_textract_full_text).\n- The crew and lunar material samples were placed in the Mobile Quarantine Facility for transport to the Lunar Receiving Laboratory in Houston, Texas (Source: NASA_NTRS_Archive_19710015566_textract_full_text).",
+      "ragas_scores": {
+        "response_relevancy": 0.4895641574684859,
+        "faithfulness": 0.5833333333333334,
+        "bleu_score": 0.678674146218212,
+        "rouge_score": 0.2406576980568012,
+        "context_precision": 0.999999999975
+      }
+    },
+    {
+      "category": "communication",
+      "mission_filter": "all",
+      "question": "What communication procedures did Mission Control use with the spacecraft during these Apollo and Shuttle missions?",
+      "context_chunks": [
+        {
+          "source": "NASA_NTRS_Archive_19710015566_textract_full_text",
+          "mission": "apollo_11"
+        },
+        {
+          "source": "NASA_NTRS_Archive_19710015566_textract_full_text",
+          "mission": "apollo_11"
+        },
+        {
+          "source": "NASA_NTRS_Archive_19710015566_textract_full_text",
+          "mission": "apollo_11"
+        },
+        {
+          "source": "NASA_NTRS_Archive_19710015566_textract_full_text",
+          "mission": "apollo_11"
+        }
+      ],
+      "answer": "**Apollo 11 Communication Procedures:**\n\n- S-band communications system provided good-quality voice communication.\n- Command module and lunar module up-data links had nominal performance.\n- Real-time and playback telemetry performance was excellent.\n- Color television pictures of high quality were received from the command module.\n- Two-way phase lock was regained when the crew acquired the high-gain antenna in the narrow beamwidth.\n- Extravehicular activity was relayed through the Manned Space Flight Network.\n- Primary coverage of extravehicular activity was provided by 210-foot antennas at Goldstone, California, and Parkes, Australia.\n- Backup coverage was provided by 85-foot antennas at Goldstone, California, and Honeysuckle Creek, Australia.\n- Voice communications during extravehicular activity were satisfactory, with some breakup primarily associated with the Lunar Module Pilot.\n- Parkes receiving station was used as the primary receiving station for real-time television transmissions.\n\n**Challenger (STS-51-L) Communication Procedures:**\n\n- The Challenger mission document does not provide specific details on communication procedures used by Mission Control with the spacecraft.\n\nIf you need more detailed information on the communication procedures for the Challenger mission, further documents or sources would need to be consulted.",
+      "ragas_scores": {
+        "response_relevancy": 0.7365720356472956,
+        "faithfulness": 0.8333333333333334,
+        "bleu_score": 0.41354771618173414,
+        "rouge_score": 0.2370766488413547,
+        "context_precision": 0.999999999975
+      }
+    },
+    {
+      "category": "lessons_learned",
+      "mission_filter": "challenger",
+      "question": "What major lessons did NASA take away from the Challenger investigation that affected future shuttle operations?",
+      "context_chunks": [
+        {
+          "source": "109-AAG_STS-51L_Mission_Audio_transcript",
+          "mission": "challenger"
+        },
+        {
+          "source": "109-AAG_STS-51L_Mission_Audio_transcript",
+          "mission": "challenger"
+        },
+        {
+          "source": "109-AAG_STS-51L_Mission_Audio_transcript",
+          "mission": "challenger"
+        },
+        {
+          "source": "108-AAG_STS-51L_Mission_Audio_transcript",
+          "mission": "challenger"
+        }
+      ],
+      "answer": "**Lessons from the Challenger Investigation:**\n\n1. **Importance of Safety and Decision-Making** (Challenger | Source: 109-AAG_STS-51L_Mission_Audio_transcript):\n   - The Challenger investigation underscored the risks inherent in manned flight and highlighted doubts about the shuttle's ability to meet national launch needs.\n   - The decision to launch involves a complex process that includes input from various levels within NASA, from administrative to project engineers. This process was reevaluated to prioritize safety and thorough decision-making.\n\n2. **Contingency Planning** (Challenger | Source: 109-AAG_STS-51L_Mission_Audio_transcript):\n   - NASA emphasized the need for contingency plans for a wide range of situations, including major accidents and minor problems or delays. This planning was crucial to ensure the shuttle program's resilience and ability to meet commitments.\n\n3. **Team Collaboration in Investigations** (Challenger | Source: 109-AAG_STS-51L_Mission_Audio_transcript):\n   - Following the Challenger accident, various NASA centers, including the Marshall Space Flight Center, played a significant role in investigating the cause of the tragedy. This collaborative effort highlighted the importance of a team approach in addressing and learning from failures.\n\nThese lessons from the Challenger investigation influenced NASA's approach to future shuttle operations, emphasizing safety, thorough decision-making processes, robust contingency planning, and collaborative investigation efforts to enhance mission success and crew safety.",
+      "ragas_scores": {
+        "response_relevancy": 0.8765936709690125,
+        "faithfulness": 0.6,
+        "bleu_score": 1.423255597518914e-09,
+        "rouge_score": 0.1130298273155416,
+        "context_precision": 0.999999999975
+      }
+    }
+  ],
+  "aggregate": {
+    "response_relevancy": {
+      "mean": 0.6337554135112753,
+      "min": 0.0,
+      "max": 0.9380904472272921,
+      "n": 8
+    },
+    "faithfulness": {
+      "mean": 0.7476190476190476,
+      "min": 0.5833333333333334,
+      "max": 1.0,
+      "n": 8
+    },
+    "bleu_score": {
+      "mean": 0.24327387768155317,
+      "min": 1.423255597518914e-09,
+      "max": 0.678674146218212,
+      "n": 8
+    },
+    "rouge_score": {
+      "mean": 0.14282772416294454,
+      "min": 0.05665722379603399,
+      "max": 0.2406576980568012,
+      "n": 8
+    },
+    "context_precision": {
+      "mean": 0.999999999975,
+      "min": 0.999999999975,
+      "max": 0.999999999975,
+      "n": 8
+    }
+  },
+  "wallclock_seconds": 246.73
+}

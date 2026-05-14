@@ -1,0 +1,16 @@
+# NASA Mission Intelligence — Evaluation Dataset
+# 8 questions spanning every category required by the rubric:
+# overview, emergency, disaster_analysis, crew, technical, timeline, communication, lessons_learned.
+# Format: one question per non-comment line, tab-separated:
+#   <category>\t<mission_filter>\t<question>
+# `mission_filter` is "all" / "apollo_11" / "apollo_13" / "challenger" and is
+# fed directly to rag_client.retrieve_documents().
+
+overview	apollo_11	Give a concise overview of the Apollo 11 mission objectives and primary milestones.
+emergency	apollo_13	What was the critical emergency that occurred during Apollo 13, and how did the crew and Mission Control respond?
+disaster_analysis	challenger	Analyze what caused the Challenger (STS-51-L) disaster and which decisions contributed to it.
+crew	apollo_11	Who were the crew members of Apollo 11 and what were their individual roles during the mission?
+technical	apollo_13	What technical systems on the Apollo 13 Lunar Module were used to keep the crew alive after the oxygen tank failure?
+timeline	apollo_11	Build a step-by-step timeline of key events during Apollo 11 from launch through lunar landing.
+communication	all	What communication procedures did Mission Control use with the spacecraft during these Apollo and Shuttle missions?
+lessons_learned	challenger	What major lessons did NASA take away from the Challenger investigation that affected future shuttle operations?
