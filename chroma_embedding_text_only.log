@@ -1,0 +1,10 @@
+2026-05-14 19:37:45,399 - INFO - Initializing ChromaDB Embedding Pipeline...
+2026-05-14 19:37:55,140 - INFO - Initializing ChromaDB Embedding Pipeline...
+2026-05-14 19:38:06,531 - INFO - Initializing ChromaDB Embedding Pipeline...
+2026-05-14 19:38:06,705 - INFO - Initialised pipeline: dir=./chroma_db_openai, collection=nasa_space_missions_text, model=text-embedding-3-small, chunk=500/100
+2026-05-14 19:38:06,706 - INFO - Collection Statistics:
+2026-05-14 19:38:07,009 - INFO - total_documents: 4793
+2026-05-14 19:38:07,009 - INFO - missions: {'apollo_11': 2582, 'apollo_13': 1917, 'challenger': 294}
+2026-05-14 19:38:07,009 - INFO - data_types: {'textract_extracted': 2994, 'transcript': 1799}
+2026-05-14 19:38:07,009 - INFO - document_categories: {'flight_plan': 187, 'public_affairs_officer': 1861, 'technical': 1524, 'command_module': 261, 'technical_report': 293, 'nasa_archive': 373, 'mission_audio': 294}
+2026-05-14 19:38:07,009 - INFO - file_types: {'text': 4793}
